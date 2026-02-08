@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Placeholder: palitan ng iyong larawan sa drawable (hal. quiz_1.png) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="400dp"
+    android:height="300dp"
+    android:viewportWidth="400"
+    android:viewportHeight="300">
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M20,20 L380,20 L380,280 L20,280 Z" />
+    <path
+        android:fillColor="#9E9E9E"
+        android:pathData="M200,150 m-40,0 a 40,40 0 1,1 80,0 a 40,40 0 1,1 -80,0" />
+</vector>
